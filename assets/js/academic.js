@@ -1,4 +1,17 @@
 (() => {
+  // Keep the readable abbreviation if a local logo is missing or cannot load.
+  document.querySelectorAll('img[data-organization-logo]').forEach((image) => {
+    const fallback = image.parentElement.querySelector('.organization-logo-fallback');
+    function updateLogo() {
+      const loaded = image.complete && image.naturalWidth > 0;
+      image.hidden = !loaded;
+      if (fallback) fallback.hidden = loaded;
+    }
+    image.addEventListener('load', updateLogo);
+    image.addEventListener('error', updateLogo);
+    updateLogo();
+  });
+
   const header = document.querySelector('.academic-header');
   const button = document.querySelector('.academic-nav-toggle');
   const links = document.getElementById('academic-navigation');

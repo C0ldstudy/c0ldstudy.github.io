@@ -51,6 +51,7 @@
   --card-padding-block: 1.5rem;
   --card-padding-inline: 1.375rem;
   --anchor-offset: 6rem;
+  --organization-logo-size: 2.75rem;
 }
 
 * {
@@ -265,7 +266,7 @@ section[id], li[id], main[id], h2[id] {
   margin-bottom: var(--space-md);
 }
 
-.news-list time, .experience-list dt {
+.news-list time {
   color: var(--muted);
   font-size: var(--font-meta);
   line-height: var(--line-height-meta);
@@ -287,11 +288,14 @@ section[id], li[id], main[id], h2[id] {
   gap: 1.25rem;
 }
 
-.research-card {
+.research-card, .publication-direction {
   --research-accent: var(--navy);
   --research-ink: var(--navy);
   --research-background: #e8f2f8;
   --research-border: #cfdee9;
+}
+
+.research-card {
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -302,14 +306,14 @@ section[id], li[id], main[id], h2[id] {
   border-radius: var(--card-radius);
 }
 
-.research-card--agent-security {
+.research-card--agent-security, .publication-direction--agent-security {
   --research-accent: var(--indigo);
   --research-ink: var(--indigo-ink);
   --research-background: #f0edfa;
   --research-border: #dcd6ee;
 }
 
-.research-card--trustworthy-ai {
+.research-card--trustworthy-ai, .publication-direction--trustworthy-ai {
   --research-accent: var(--green);
   --research-ink: var(--green-ink);
   --research-background: #e8f4ef;
@@ -326,13 +330,41 @@ section[id], li[id], main[id], h2[id] {
 
 .research-card h3 { color: var(--research-ink); margin-bottom: var(--space-md); }
 .research-card p { margin-bottom: var(--space-xl); }
-.research-card .resource-links {
+.representative-work {
   margin-top: auto;
   padding-top: var(--space-md);
   border-top: 1px solid var(--research-border);
 }
-.research-card .resource-links a { color: var(--research-ink); }
-.research-card .resource-links a:hover { color: var(--navy); }
+.research-card .representative-heading {
+  margin: 0 0 var(--space-sm);
+  color: var(--research-ink);
+  font-size: var(--font-note);
+  font-weight: 600;
+}
+.representative-list { display: grid; gap: var(--space-sm); margin: 0; padding: 0; list-style: none; }
+.representative-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  color: var(--research-ink);
+  font-size: var(--font-link);
+  font-weight: 600;
+}
+.representative-list a:hover { color: var(--navy); }
+.representative-venue { display: block; color: var(--text); font-size: var(--font-note); line-height: var(--line-height-meta); }
+
+.publication-direction {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 var(--space-sm);
+  padding: 0.2rem var(--space-sm);
+  color: var(--research-ink);
+  background: var(--research-background);
+  border-radius: 4px;
+  font-size: 0.78125rem;
+  line-height: 1.5;
+  font-weight: 500;
+}
 
 .resource-links, .social-links {
   display: flex;
@@ -398,11 +430,56 @@ section[id], li[id], main[id], h2[id] {
   min-height: 2rem;
   line-height: var(--line-height-meta);
 }
-.experience-list { margin: 0; }
-.experience-list dt { font-weight: 600; }
-.experience-list strong { color: var(--navy); }
+.background-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--space-3xl);
+}
 
-.experience-list > div, .service-group {
+.background-column { min-width: 0; }
+.background-column > h3 { margin-bottom: var(--space-xl); }
+.background-list, .background-degrees { margin: 0; padding: 0; list-style: none; }
+.background-list > li {
+  display: grid;
+  grid-template-columns: var(--organization-logo-size) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-md);
+}
+.background-list > li + li { margin-top: var(--space-xl); }
+.background-details { min-width: 0; }
+.organization-logo {
+  display: grid;
+  place-items: center;
+  width: var(--organization-logo-size);
+  height: var(--organization-logo-size);
+  margin-top: 0.125rem;
+  color: var(--muted);
+}
+.organization-logo img { width: 100%; height: 100%; object-fit: contain; }
+.organization-logo-fallback { font-size: var(--font-note); font-weight: 600; }
+.organization-logo [hidden] { display: none; }
+.background-institution {
+  margin-bottom: var(--space-xs);
+  color: var(--navy);
+  font-weight: 600;
+  line-height: var(--line-height-title);
+  text-wrap: pretty;
+}
+.background-date {
+  margin: var(--space-sm) 0 0;
+  color: var(--muted);
+  font-size: var(--font-note);
+  line-height: var(--line-height-meta);
+  font-variant-numeric: tabular-nums;
+}
+.background-date time { white-space: nowrap; }
+.background-degrees, .background-role { font-size: var(--font-meta); line-height: var(--line-height-body); }
+.background-degrees li + li { margin-top: var(--space-xs); }
+.background-role { margin: 0; }
+.background-advisor { margin: var(--space-xs) 0 0; color: var(--muted); font-size: var(--font-meta); }
+
+.service-group {
   display: grid;
   grid-template-columns: var(--meta-column) minmax(0, 1fr);
   align-items: baseline;
@@ -420,7 +497,7 @@ section[id], li[id], main[id], h2[id] {
 
 .service-entries { margin: 0; padding: 0; list-style: none; }
 .service-entries li:not(:last-child) { margin-bottom: var(--space-sm); }
-.experience-list > div:last-child, .service-group:last-child { margin-bottom: 0; }
+.service-group:last-child { margin-bottom: 0; }
 
 .page-heading { padding: 2.75rem 0 1.5rem; }
 .publication-year { padding-bottom: 2.25rem; }
@@ -474,14 +551,14 @@ section[id], li[id], main[id], h2[id] {
 }
 
 @media (min-width: 64rem) {
-  .research-card .resource-links {
-    /* Reserve two link rows so all desktop panel dividers align. */
-    min-height: calc(4rem + var(--space-xs) + var(--space-md) + 1px);
-    align-content: flex-start;
+  .representative-work {
+    /* Align panel dividers while accommodating two works and a full track label. */
+    min-height: 11.5rem;
   }
 }
 
 @media (max-width: 55.999rem) {
+  .background-columns { grid-template-columns: 1fr; gap: var(--space-2xl); }
   .academic-header { position: static; }
   .academic-header.nav-enhanced { position: sticky; }
   .academic-nav { flex-wrap: wrap; padding-block: var(--space-sm); }
@@ -514,7 +591,7 @@ section[id], li[id], main[id], h2[id] {
 @media (max-width: 39.999rem) {
   :root { --page-gutter: 1rem; }
   .news-list li { gap: var(--space-md); }
-  .experience-list > div, .service-group { grid-template-columns: 1fr; gap: var(--space-xs); }
+  .service-group { grid-template-columns: 1fr; gap: var(--space-xs); }
 }
 
 @media (prefers-reduced-motion: reduce) {
