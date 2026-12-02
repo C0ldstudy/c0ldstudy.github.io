@@ -2,4 +2,4 @@ User-agent: *
 
 Disallow: /norobots/
 
-Sitemap: http://c0ldstudy.github.io/sitemap.xml
+Sitemap: https://c0ldstudy.github.io/sitemap.xml

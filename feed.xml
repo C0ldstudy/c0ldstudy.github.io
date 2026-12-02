@@ -1,17 +1,17 @@
 
 
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <id>http://c0ldstudy.github.io/</id>
+  <id>https://c0ldstudy.github.io/</id>
   <title>c0ldstudy</title>
   <subtitle>A minimal, responsive and feature-rich Jekyll theme for technical writing.</subtitle>
-  <updated>2026-03-27T19:16:07-07:00</updated>
+  <updated>2026-12-01T20:30:19-08:00</updated>
   <author>
     <name>Jiacen (Jason) Xu</name>
-    <uri>http://c0ldstudy.github.io/</uri>
+    <uri>https://c0ldstudy.github.io/</uri>
   </author>
-  <link rel="self" type="application/atom+xml" href="http://c0ldstudy.github.io/feed.xml"/>
+  <link rel="self" type="application/atom+xml" href="https://c0ldstudy.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en"
-    href="http://c0ldstudy.github.io/"/>
+    href="https://c0ldstudy.github.io/"/>
   <generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator>
   <rights> © 2026 Jiacen (Jason) Xu </rights>
   <icon>/assets/img/favicons/favicon.ico</icon>
@@ -21,13 +21,13 @@
   
   <entry>
     <title>LLM Deploy</title>
-    <link href="http://c0ldstudy.github.io/posts/LLM_Deploy/" rel="alternate" type="text/html" title="LLM Deploy" />
+    <link href="https://c0ldstudy.github.io/posts/LLM_Deploy/" rel="alternate" type="text/html" title="LLM Deploy" />
     <published>2023-11-10T00:00:00-08:00</published>
   
     <updated>2024-03-24T16:03:27-07:00</updated>
   
-    <id>http://c0ldstudy.github.io/posts/LLM_Deploy/</id>
-    <content src="http://c0ldstudy.github.io/posts/LLM_Deploy/" />
+    <id>https://c0ldstudy.github.io/posts/LLM_Deploy/</id>
+    <content src="https://c0ldstudy.github.io/posts/LLM_Deploy/" />
     <author>
       <name>Jiacen (Jason) Xu</name>
     </author>
@@ -66,13 +66,13 @@ pip install lmdeploy
   
   <entry>
     <title>[SP2024] Understanding and Bridging the Gap Between Unsupervised Network Representation Learning and Security Analytics</title>
-    <link href="http://c0ldstudy.github.io/posts/GSA/" rel="alternate" type="text/html" title="[SP2024] Understanding and Bridging the Gap Between Unsupervised Network Representation Learning and Security Analytics" />
+    <link href="https://c0ldstudy.github.io/posts/GSA/" rel="alternate" type="text/html" title="[SP2024] Understanding and Bridging the Gap Between Unsupervised Network Representation Learning and Security Analytics" />
     <published>2023-10-21T00:00:00-07:00</published>
   
     <updated>2023-11-20T09:51:07-08:00</updated>
   
-    <id>http://c0ldstudy.github.io/posts/GSA/</id>
-    <content src="http://c0ldstudy.github.io/posts/GSA/" />
+    <id>https://c0ldstudy.github.io/posts/GSA/</id>
+    <content src="https://c0ldstudy.github.io/posts/GSA/" />
     <author>
       <name>Jiacen (Jason) Xu</name>
     </author>
@@ -115,13 +115,13 @@ booktitle = {2024 IEEE Symposium on Secu...
   
   <entry>
     <title>LLM Paper Summary</title>
-    <link href="http://c0ldstudy.github.io/posts/LLM_Paper_Summary/" rel="alternate" type="text/html" title="LLM Paper Summary" />
+    <link href="https://c0ldstudy.github.io/posts/LLM_Paper_Summary/" rel="alternate" type="text/html" title="LLM Paper Summary" />
     <published>2023-06-10T00:00:00-07:00</published>
   
     <updated>2023-06-10T00:00:00-07:00</updated>
   
-    <id>http://c0ldstudy.github.io/posts/LLM_Paper_Summary/</id>
-    <content src="http://c0ldstudy.github.io/posts/LLM_Paper_Summary/" />
+    <id>https://c0ldstudy.github.io/posts/LLM_Paper_Summary/</id>
+    <content src="https://c0ldstudy.github.io/posts/LLM_Paper_Summary/" />
     <author>
       <name>Jiacen (Jason) Xu</name>
     </author>
@@ -164,13 +164,13 @@ Model Structure:
   
   <entry>
     <title>Transformer Related Implementation</title>
-    <link href="http://c0ldstudy.github.io/posts/Transformer_Related_Implementation/" rel="alternate" type="text/html" title="Transformer Related Implementation" />
+    <link href="https://c0ldstudy.github.io/posts/Transformer_Related_Implementation/" rel="alternate" type="text/html" title="Transformer Related Implementation" />
     <published>2023-05-20T00:00:00-07:00</published>
   
     <updated>2023-05-20T00:00:00-07:00</updated>
   
-    <id>http://c0ldstudy.github.io/posts/Transformer_Related_Implementation/</id>
-    <content src="http://c0ldstudy.github.io/posts/Transformer_Related_Implementation/" />
+    <id>https://c0ldstudy.github.io/posts/Transformer_Related_Implementation/</id>
+    <content src="https://c0ldstudy.github.io/posts/Transformer_Related_Implementation/" />
     <author>
       <name>Jiacen (Jason) Xu</name>
     </author>
@@ -209,13 +209,13 @@ High-leve...
   
   <entry>
     <title>ChatGPT Prompt Course Note</title>
-    <link href="http://c0ldstudy.github.io/posts/ChatGPT_Prompt/" rel="alternate" type="text/html" title="ChatGPT Prompt Course Note" />
+    <link href="https://c0ldstudy.github.io/posts/ChatGPT_Prompt/" rel="alternate" type="text/html" title="ChatGPT Prompt Course Note" />
     <published>2023-04-25T00:00:00-07:00</published>
   
     <updated>2023-05-08T21:20:38-07:00</updated>
   
-    <id>http://c0ldstudy.github.io/posts/ChatGPT_Prompt/</id>
-    <content src="http://c0ldstudy.github.io/posts/ChatGPT_Prompt/" />
+    <id>https://c0ldstudy.github.io/posts/ChatGPT_Prompt/</id>
+    <content src="https://c0ldstudy.github.io/posts/ChatGPT_Prompt/" />
     <author>
       <name>Jiacen (Jason) Xu</name>
     </author>
