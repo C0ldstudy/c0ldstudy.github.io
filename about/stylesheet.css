@@ -496,6 +496,7 @@ section[id], li[id], main[id], h2[id] {
 }
 
 .service-entries { margin: 0; padding: 0; list-style: none; }
+.service-entries--journals { text-wrap: pretty; }
 .service-entries li:not(:last-child) { margin-bottom: var(--space-sm); }
 .service-group:last-child { margin-bottom: 0; }
 
